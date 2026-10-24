@@ -2,7 +2,7 @@
 
 A one-man submarine for [Submersibles](https://github.com/the-rusty-shackleford/minecraft-submersibles),
 the submarine protocol layered on [Vanilla Wheels](https://github.com/the-rusty-shackleford/minecraft-vanilla-wheels),
-on NeoForge 1.21.1, from nfx's brief: "a one-man wet-bike sub, bubble canopy, single prop, one
+on NeoForge 1.21.1, from the brief: "a one-man wet-bike sub, bubble canopy, single prop, one
 spotlight", fast, cheap and fragile. One block a metre: a pod 3.0 long (3.3 to its duct), 1.4
 across, 1.8 to the top of the bubble, yellow. There is no Java in it: the submarine is two datapack
 profiles, a Blockbench mesh and a sound, and the protocols do the rest, so diving, the fit-out and
@@ -27,7 +27,7 @@ Vanilla Wheels'.
 ## Getting one
 
 - **The pod**, at a crafting table: three glass blocks over copper blocks round a barrel
-  (`G G G / C B C / _ C _`). Copper, as nfx's brief has it: cheap.
+  (`G G G / C B C / _ C _`). Copper, as the brief has it: cheap.
 - **The submarine**: the pod and an engine at a crafting table give the packed Scout. Only the
   Scout's own pod matches (`neoforge:components` on the chassis's vehicle). A Mechanic Lift builds
   one too, on land.
@@ -35,7 +35,7 @@ Vanilla Wheels'.
 
 ## Numbers
 
-In Submersibles' terms (`data/scout_sub/submersibles/submarine/scout.json`), from nfx's proposed
+In Submersibles' terms (`data/scout_sub/submersibles/submarine/scout.json`), from the brief's proposed
 stats:
 
 | | |
@@ -88,4 +88,4 @@ fit-out's slots, the locker).
 
 ## License
 
-AGPL-3.0-or-later. Copyright Rusty Shackleford and nfx.
+AGPL-3.0-or-later. Copyright Chunkworks.

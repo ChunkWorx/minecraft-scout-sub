@@ -5,9 +5,9 @@ Run from the repository root:
 
     uv run --no-project --with numpy python devtools/art/build.py
 
-Everything it writes is committed; this script is the source of truth for those files. nfx's words
+Everything it writes is committed; this script is the source of truth for those files. Its words
 are the brief ("a one-man wet-bike sub, bubble canopy, single prop, one spotlight", fast, cheap and
-fragile); the model is our own. Copyright 2026 Rusty Shackleford and nfx.
+fragile); the model is our own. Copyright 2026 Chunkworks.
 SPDX-License-Identifier: AGPL-3.0-or-later.
 
 The pod and its canopy are a voxel shell (the shared minecraft mods/tools/bbgen/voxel.py): a
@@ -255,7 +255,7 @@ HULL = [(-0.62, 0.62, 0.25, 1.15, 0.00, 0.45),     # the nose
 
 
 def submarine_profile(props: list[dict]) -> dict:
-    """The Scout to Submersibles: fast, nimble and fragile (nfx's numbers, in this protocol's terms)."""
+    """The Scout to Submersibles: fast, nimble and fragile (the brief's numbers, in this protocol's terms)."""
     return {
         # Top speed 0.030 * (1 - 0.064) / 0.064 = 0.44 blocks a tick, 8.8 a second.
         "properties": {"engineSpeed": 0.030, "friction": 0.020, "verticalSpeed": 0.14, "yawSpeed": 3.5,
@@ -277,7 +277,7 @@ def submarine_profile(props: list[dict]) -> dict:
 
 CHASSIS = {"vanillawheels:vehicle": f"{NS}:{NAME}"}
 
-# The pod, at a crafting table: copper (cheap, as nfx's brief has it) under a bubble, round its locker.
+# The pod, at a crafting table: copper (cheap, as the brief has it) under a bubble, round its locker.
 CHASSIS_RECIPE = {
     "type": "minecraft:crafting_shaped", "category": "misc",
     "pattern": ["GGG", "CBC", " C "],

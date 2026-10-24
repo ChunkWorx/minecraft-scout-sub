@@ -8,7 +8,7 @@ issueTrackerURL="https://github.com/the-rusty-shackleford/minecraft-scout-sub/is
 modId="${mod_id}"
 version="${mod_version}"
 displayName="${mod_name}"
-authors="Rusty Shackleford, nfx"
+authors="Chunkworks"
 description='''
 The Scout: a one-man submarine for Submersibles. Its pilot sits astride
 under a bubble canopy; a locker of one row, a single spotlight, one screw;
