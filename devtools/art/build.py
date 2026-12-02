@@ -10,7 +10,7 @@ are the brief ("a one-man wet-bike sub, bubble canopy, single prop, one spotligh
 fragile); the model is our own. Copyright 2026 Chunkworks.
 SPDX-License-Identifier: AGPL-3.0-or-later.
 
-The pod and its canopy are a voxel shell (the shared minecraft mods/tools/bbgen/voxel.py): a
+The pod and its canopy are a voxel shell (the shared chunkworx/tools/bbgen/voxel.py): a
 superellipse section swept along a rounded nose, a body and a tapering tail, with an ellipsoid dome
 over the pilot; hollow through the cabin, the dome glazed wherever it stands above the pod, so the
 pilot sits low in the pod with his head in the bubble. The spotlight is the nose itself; the screw
@@ -27,7 +27,7 @@ import numpy as np
 
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT.parent / "tools/bbgen"))
-import bbgen  # noqa: E402  (the shared Blockbench writer: minecraft mods/tools/bbgen)
+import bbgen  # noqa: E402  (the shared Blockbench writer: chunkworx/tools/bbgen)
 import voxel  # noqa: E402
 
 NS = "scout_sub"
@@ -337,7 +337,7 @@ SOUND_SRC = ROOT / "devtools/art/sounds/src"
 def sounds() -> None:
     """The engine's loop, from the submarine engine's steady whirr: see devtools/art/sounds/SOURCES.md. Needs ffmpeg and numpy (`--with numpy`)."""
     sys.path.insert(0, str(ROOT.parent / "tools/sound"))
-    import cutlib  # noqa: E402  (the shared cutter: minecraft mods/tools/sound)
+    import cutlib  # noqa: E402  (the shared cutter: chunkworx/tools/sound)
     start, length, fade = 35.52, 3.0656, 0.20
     cutlib.write_ogg(ASSETS / "sounds/engine.ogg",
                      cutlib.loop(SOUND_SRC / "438731-submarine-engine-start.ogg", start, start + length + fade, fade, 0.8))

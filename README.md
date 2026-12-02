@@ -60,7 +60,7 @@ uv run --no-project --with numpy python devtools/art/build.py
 uv run --no-project --with numpy python devtools/art/build.py sounds    # needs ffmpeg
 ```
 
-The pod and its bubble are a voxel shell (the shared `minecraft mods/tools/bbgen/voxel.py`): a
+The pod and its bubble are a voxel shell (the shared `chunkworx/tools/bbgen/voxel.py`): a
 superellipse section swept along a rounded nose, a body and a tapering tail, with an ellipsoid dome
 over the cabin, on a lattice of single voxels (it is small), hollowed in three dimensions through
 the cabin; glass wherever the dome stands clear of the pod, a dark rim where they meet; 531 boxes
